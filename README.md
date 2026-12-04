@@ -1,13 +1,22 @@
 # 221B — O Caso dos 10 Mil | Sherlock vs. Moriarty
 
-**Versão 2.1.0 — Crônicas de Baker Street** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
+**Versão 2.3.0 — Biblioteca de Baker Street** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
 
 ## Executar e preservar seus dados
 
 1. Extraia toda a pasta. Abra `index.html` no Chrome ou Edge para testar localmente. Não abra o HTML dentro do ZIP.
-2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8003 -c-1` dentro da pasta e acesse `http://localhost:8003` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
-3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.1 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
-4. O JSON exportado pela V2.1 também pode ser lido pela V1.0. Preferências de som, meta mensal e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8087 -c-1` dentro da pasta e acesse `http://localhost:8087` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
+3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.3 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
+4. O JSON exportado pela V2.3 também pode ser lido pela V1.0. Preferências de som, meta mensal, leitura e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+
+## V2.3 — Biblioteca de Baker Street
+
+- Primeira edição: **Um escândalo na Boêmia**, adaptação livre e condensada em português do conto de Arthur Conan Doyle (publicado em 1891, reunido em *The Adventures of Sherlock Holmes*, 1892). Seis quadros com arte original gerada para o jogo e diálogos adaptados, não transcrições da obra.
+- Leitor quadro a quadro, edição inteira, transições, zoom suave, balões, leitura automática a cada 18 segundos, pausa ao ocultar o aplicativo e controle de movimento. As imagens dos quadros são estáticas; as animações são CSS, não vídeo ou dublagem.
+- Marcador local, desafio literário e catálogo dos 12 contos. Apenas a primeira HQ está disponível; os demais são planejados. Fonte e leitura integral em inglês: https://www.gutenberg.org/ebooks/1661 ; texto consultado: https://www.gutenberg.org/files/1661/1661-h/1661-h.htm . Obras originais de Doyle (1859–1930) em domínio público no Brasil; não foram copiadas traduções ou HQs modernas.
+- Leitura independente da meta, sem alterar depósitos, HP, XP financeiro ou moedas. Preferências e marcador ficam na chave `221b.library.v1`, fora do backup financeiro schema 1.
+- Seis novos testes (50 totais); todos os quadros e scripts no precache 2.3.0. Teste visual no Chromium bloqueado pela política do ambiente. Publicação e teste offline real pendentes.
+- Para publicar, parta da main e utilize uma branch `dev/v2.3-biblioteca`; não sobrescreva a licença existente nem envie backups. A V2.3 incorpora as melhorias da V2.0 até a V2.2.
 
 ## V2.1 — Crônicas de Baker Street
 

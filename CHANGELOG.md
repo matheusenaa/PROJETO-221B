@@ -1,3 +1,11 @@
+## 2.3.0 — Biblioteca de Baker Street
+
+- Primeira HQ original em seis quadros: Um escândalo na Boêmia.
+- Leitor com transições CSS, balões, zoom suave, leitura automática, edição completa, marcador e opção de movimento reduzido.
+- Desafio de dedução sem efeito financeiro e catálogo dos 12 contos da coletânea de 1892.
+- Fonte literária creditada, seis quadros e scripts no cache offline; 50 testes automatizados.
+- Formato financeiro schema 1 e versões anteriores preservados. Publicação e validação visual real pendentes.
+
 ## 2.2.0 — Universo 221B
 
 - Escritório cinematográfico animado e estante interativa.
