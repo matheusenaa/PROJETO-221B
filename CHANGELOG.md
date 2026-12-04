@@ -1,3 +1,10 @@
+## 2.2.0 — Universo 221B
+
+- Escritório cinematográfico animado e estante interativa.
+- Seis recompensas equipáveis individualmente e quatro cosméticos por moedas virtuais.
+- Baús com revelação animada, sem prêmios duplicados.
+- Preferências locais separadas do backup financeiro, cache offline atualizado e oito novos testes.
+
 ## 2.1.0 — Crônicas de Baker Street
 
 - Dossiês narrativos desbloqueáveis e diálogos reativos ao combate.

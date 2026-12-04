@@ -66,3 +66,13 @@ Use a branch `dev/v2.1-chronicles`, copie a pasta extraída para a raiz do clone
 Estrutura: `core.js` (regras originais), `app.js` (interface original), `watson-core.js` (cálculos), `watson.js` (interface Watson), `battle-core.js` (regras RPG), `battle.js` (interface RPG), `style.css`, `manifest.webmanifest`, `sw.js`, `assets/`, `tests/`, `.github/workflows/test.yml`.
 
 Imagens: cartazes originais do projeto. Tema inspirado em Sherlock Holmes, sem afiliação oficial. Nenhuma dependência externa em tempo de execução.
+
+## V2.2.0 — Universo 221B
+
+A seção Escritório agora contém um cenário vitoriano animado (GIF local, com alternativa estática para movimento reduzido) e uma estante interativa. Os seis itens da campanha são liberados automaticamente nos marcos anteriores; cada item pode ser guardado, equipado e inspecionado individualmente. Os antigos temas continuam disponíveis e alteram a iluminação do mesmo cenário, além de equipar o item correspondente.
+
+O empório oferece quatro acessórios cosméticos por moedas virtuais conquistadas nos capítulos (60, 140, 260 e 500 moedas). Não existem compras com dinheiro real, sorteios pagos ou efeitos sobre o HP. Se uma exclusão reduzir as moedas conquistadas, os itens que não couberem no saldo são suspensos na ordem de aquisição e voltam quando houver saldo suficiente. O saldo de moedas nunca fica negativo. Os baús gratuitos revelam as recompensas já desbloqueadas e não geram ganhos duplicados.
+
+O backup financeiro permanece no formato schema 1; os temas, itens guardados, trocas virtuais e baús abertos são preferências locais deste navegador, não incluídas no backup financeiro. Os recursos novos fazem parte do cache PWA 2.2.0. Nenhuma dependência paga ou API externa.
+
+Teste com `node --test` (44 testes) e `npx --yes http-server . -a 127.0.0.1 -p 8086 -c-1`. Abra http://localhost:8086. Se a porta estiver reservada, escolha outra porta livre. Consulte VALIDACAO_V22.md. A navegação real do Chromium neste ambiente foi bloqueada por política; interface visual, GIF, áudio e offline precisam da validação no aparelho do usuário.
