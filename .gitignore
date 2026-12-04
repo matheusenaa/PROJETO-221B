@@ -1,0 +1,7 @@
+221b-backup-*.json
+221b-depositos-*.csv
+*.log
+.env
+node_modules/
+.DS_Store
+Thumbs.db
