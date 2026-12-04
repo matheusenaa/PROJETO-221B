@@ -1,3 +1,10 @@
+## 2.0.0 — Sherlock vs. Moriarty
+
+- Combate, 10.000 HP ligados ao saldo, fases e cena final ilustrada.
+- Críticos e combos em XP virtual, seis capítulos, inventário e moedas por marcos.
+- Sons opcionais, efeitos de impacto, histórico e recálculo a partir dos backups existentes.
+- Cache PWA atualizado; 25 testes automatizados.
+
 ## 1.1.0 — Operação Watson
 
 - Calendário e relatório financeiro, contagem regressiva, metas ajustáveis e projeções.

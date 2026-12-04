@@ -1,13 +1,23 @@
-# 221B — O Caso dos 10 Mil | Operação Watson
+# 221B — O Caso dos 10 Mil | Sherlock vs. Moriarty
 
-**Versão 1.1.0** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
+**Versão 2.0.0** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
 
 ## Executar e preservar seus dados
 
 1. Extraia toda a pasta. Abra `index.html` no Chrome ou Edge para testar localmente. Não abra o HTML dentro do ZIP.
-2. Para testar PWA e offline, execute `python -m http.server 8000` dentro da pasta e acesse `http://localhost:8000` (Python gratuito), ou publique no GitHub Pages HTTPS.
-3. Antes de atualizar, exporte um backup JSON na V1.0. A V1.1 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
-4. O JSON exportado pela V1.1 também pode ser lido pela V1.0. Preferências de som e meta mensal ficam em uma chave local separada e não fazem parte do backup financeiro.
+2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8000 -c-1` dentro da pasta e acesse `http://localhost:8000` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
+3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.0 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
+4. O JSON exportado pela V2.0 também pode ser lido pela V1.0. Preferências de som e meta mensal ficam em uma chave local separada e não fazem parte do backup financeiro.
+
+## V2.0 — Sherlock vs. Moriarty
+
+- Chefão de 10.000 HP. R$ 1 realmente guardado equivale a 1 HP; centavos equivalem a frações de HP. Vitória apenas ao atingir R$ 10.000, inclusive com depósitos anteriores, avulsos e presentes.
+- Cinco fases visuais, retrato vetorial original, animação de impacto, dano flutuante, aviso na tela e cena final com caixão vitoriano fechado e selo de conclusão. Som respeita a opção de Watson e animações respeitam movimento reduzido.
+- Golpe crítico determinístico por identificador do depósito (aproximadamente 15%), com bônus de 25% dos HP de dano em XP, arredondado para baixo. Combo por dias consecutivos: a partir de três dias, 5 XP por dia da sequência, limitado a 35 XP, uma vez por data. Bônus são exclusivamente virtuais, nunca alteram saldo ou HP.
+- Seis capítulos, mapa textual da campanha, inventário, baús de marcos e moedas virtuais acumuladas automaticamente. Não há loja, decoração do escritório nem chefões adicionais nesta versão.
+- O RPG é recalculado dos registros financeiros, sem chave de dados extra. Importação, exclusão e reset recalculam HP, recompensas e histórico; a restauração não reproduz a animação dos ataques. O histórico visual mostra os últimos oito registros.
+- A PWA inclui as duas novas ilustrações e os scripts no cache offline. A primeira abertura online prepara o cache; use Aplicar atualização quando disponível ou feche todas as janelas/abas da versão anterior e abra novamente conectado. Não apague os dados do site.
+- Desenvolvimento: branch `dev/v2.0-moriarty`; publicação apenas após validação prática. Execute `node --test`.
 
 ## Novidades da Operação Watson
 
