@@ -3,7 +3,7 @@
 const U=UniverseCore,KEY='221b.universe.settings';let prefs=U.normalize(null),focused='lupa',animationTimer;
 try{prefs=U.normalize(JSON.parse(localStorage.getItem(KEY)));}catch{}
 function persist(next){prefs=next;try{localStorage.setItem(KEY,JSON.stringify(prefs));}catch{notice('A decoração não pôde ser salva neste aparelho.',true);}}
-function act(fn,id){try{persist(fn(state.entries,prefs,id));focused=id;render();}catch(e){notice(e.message,true);}}
+function act(fn,id){try{persist(fn(state.entries,prefs,id));focused=id;render();if(window.AgentUI)window.AgentUI.render();}catch(e){notice(e.message,true);}}
 function icon(id,cls=''){const img=el('img',cls);img.src=`assets/item-${id}.svg`;img.alt='';img.width=120;img.height=120;return img;}
 function choose(id){focused=id;render();}
 function render(){const v=U.view(state.entries,prefs);$('universe-balance').textContent=v.balance.toLocaleString('pt-BR');$('universe-earned').textContent=`${v.earned} conquistadas · ${v.spent} utilizadas`;const shelf=$('universe-shelf');shelf.replaceChildren();const inventory=$('universe-inventory');inventory.replaceChildren();const store=$('universe-store');store.replaceChildren();const chests=$('universe-chests');chests.replaceChildren();$('universe-count').textContent=`${v.items.filter(x=>x.equipped).length}/${v.items.length} equipados`;
@@ -15,5 +15,5 @@ for(const [i,item] of v.items.entries()){
 }
 const item=v.items.find(x=>x.id===focused&&x.available)||v.items.find(x=>x.available);$('universe-detail-art').src=`assets/item-${item.id}.svg`;$('universe-detail-name').textContent=item.name;$('universe-detail-text').textContent=item.desc+' · '+(item.equipped?'Exposto na estante':'Guardado no inventário');
 }
-window.UniverseUI={render,equipChapter:i=>{const id=U.rewards[i]?.id;if(id)act(U.equip,id);}};render();
+window.UniverseUI={render,wallet:()=>U.view(state.entries,prefs),buyWardrobe:id=>{if(!U.wardrobe.some(x=>x.id===id))throw Error('Acessório inválido.');persist(U.buy(state.entries,prefs,id));render();},equipChapter:i=>{const id=U.rewards[i]?.id;if(id)act(U.equip,id);}};render();
 })();

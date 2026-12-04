@@ -1,3 +1,10 @@
+## 2.7.0 — O Investigador
+
+- Perfil e guarda-roupa com nove retratos e acessórios equipáveis.
+- Carteira virtual compartilhada com o empório, habilidades e relíquias.
+- Leitura automática com velocidade, contador e reinício.
+- Cache offline atualizado; esquema financeiro preservado.
+
 ## 2.6.0 — The Strand Magazine
 
 - Duas novas HQs condensadas com três quadros cada e capas para as três edições.
