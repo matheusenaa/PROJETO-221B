@@ -1,3 +1,11 @@
+## 2.1.0 — Crônicas de Baker Street
+
+- Dossiês narrativos desbloqueáveis e diálogos reativos ao combate.
+- Missões diárias e semanais opcionais, calculadas sem modificar os registros.
+- Galeria do escritório com temas cosméticos e preferência local.
+- Trilha instrumental original sintetizada localmente e desligada por padrão.
+- Cache offline atualizado; 36 testes automatizados, validação prática pendente.
+
 ## 2.0.1 — Edição cinematográfica
 
 - Duas animações GIF aprovadas (Moriarty e Caso Encerrado), com seis quadros em loop.

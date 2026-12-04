@@ -1,23 +1,33 @@
 # 221B — O Caso dos 10 Mil | Sherlock vs. Moriarty
 
-**Versão 2.0.1** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
+**Versão 2.1.0 — Crônicas de Baker Street** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
 
 ## Executar e preservar seus dados
 
 1. Extraia toda a pasta. Abra `index.html` no Chrome ou Edge para testar localmente. Não abra o HTML dentro do ZIP.
-2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8002 -c-1` dentro da pasta e acesse `http://localhost:8002` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
-3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.0 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
-4. O JSON exportado pela V2.0 também pode ser lido pela V1.0. Preferências de som e meta mensal ficam em uma chave local separada e não fazem parte do backup financeiro.
+2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8003 -c-1` dentro da pasta e acesse `http://localhost:8003` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
+3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.1 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
+4. O JSON exportado pela V2.1 também pode ser lido pela V1.0. Preferências de som, meta mensal e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+
+## V2.1 — Crônicas de Baker Street
+
+- Seis dossiês narrativos originais; leitura e revisita dos capítulos desbloqueados pelo saldo.
+- Reações textuais de Moriarty por fase e mensagem de Watson na vitória.
+- Missões opcionais: uma economia no dia, três datas distintas na semana e duas modalidades na semana. Sem dinheiro virtual contabilizado no saldo, penalidades ou exigência de valor mínimo. Os períodos usam a data local e semanas de segunda a domingo.
+- Galeria do escritório: seis temas cosméticos, selecionáveis sem gastar moedas. A apresentação usa a arte existente da porta e estilos de moldura, não um cenário 3D ou novas fotografias de cada objeto. A preferência é local e não entra no backup financeiro.
+- Trilha instrumental original sintetizada via Web Audio, opt-in independente do som de efeitos; interrompida ao ocultar a página. Sem arquivos externos, sem dublagem.
+- 36 testes automatizados. Preservados GIFs aprovados, HP, backups e os recursos da V2.0.1. Cache atualizado para 2.1.0. Validação visual e áudio reais pendentes.
+- A V2.0.1 ainda não foi publicada no GitHub neste fluxo; depois de validar a V2.1, publique o pacote completo em branch separada partindo da main, preservando a licença MIT existente e as tags anteriores.
 
 ## V2.0 — Sherlock vs. Moriarty
 
 - Chefão de 10.000 HP. R$ 1 realmente guardado equivale a 1 HP; centavos equivalem a frações de HP. Vitória apenas ao atingir R$ 10.000, inclusive com depósitos anteriores, avulsos e presentes.
 - Cinco fases visuais, retrato cinematográfico animado, animação de impacto, dano flutuante, aviso na tela e cena final animada com a placa Caso Encerrado — Missão Concluída. Som respeita a opção de Watson e animações respeitam movimento reduzido.
 - Golpe crítico determinístico por identificador do depósito (aproximadamente 15%), com bônus de 25% dos HP de dano em XP, arredondado para baixo. Combo por dias consecutivos: a partir de três dias, 5 XP por dia da sequência, limitado a 35 XP, uma vez por data. Bônus são exclusivamente virtuais, nunca alteram saldo ou HP.
-- Seis capítulos, mapa textual da campanha, inventário, baús de marcos e moedas virtuais acumuladas automaticamente. Não há loja, decoração do escritório nem chefões adicionais nesta versão.
+- Seis capítulos, mapa textual da campanha, inventário, baús de marcos e moedas virtuais acumuladas automaticamente. Não há loja de moedas nem chefões adicionais. A V2.1 adiciona uma galeria de escritório com temas desbloqueáveis.
 - O RPG é recalculado dos registros financeiros, sem chave de dados extra. Importação, exclusão e reset recalculam HP, recompensas e histórico; a restauração não reproduz a animação dos ataques. O histórico visual mostra os últimos oito registros.
 - A PWA inclui os dois GIFs aprovados e as duas imagens estáticas para movimento reduzido e os scripts no cache offline. A primeira abertura online prepara o cache; use Aplicar atualização quando disponível ou feche todas as janelas/abas da versão anterior e abra novamente conectado. Não apague os dados do site.
-- Desenvolvimento: branch `dev/v2.0-moriarty`; publicação apenas após validação prática. Execute `node --test`.
+- Desenvolvimento: branch `dev/v2.1-chronicles`; publicação apenas após validação prática. Execute `node --test`.
 
 ## Novidades da Operação Watson
 
@@ -51,7 +61,7 @@ O workflow GitHub Actions executa a mesma suíte. Consulte VALIDACAO_V2.md para 
 
 ## GitHub (repositório existente)
 
-Use a branch `dev/v2.0-moriarty`, copie a pasta extraída para a raiz do clone, preservando LICENSE e .git, execute os testes, commit e push. Abra PR para main somente após validar. As tags v1.0.0 e v1.1.0 continuam intactas. Após merge, GitHub Pages publica main automaticamente. Crie a tag v2.0.1 apenas após aprovação. Não altere a origem do site nem a chave de armazenamento.
+Use a branch `dev/v2.1-chronicles`, copie a pasta extraída para a raiz do clone, preservando LICENSE e .git, execute os testes, commit e push. Abra PR para main somente após validar. As tags v1.0.0 e v1.1.0 continuam intactas. Após merge, GitHub Pages publica main automaticamente. Crie a tag v2.0.1 apenas após aprovação. Não altere a origem do site nem a chave de armazenamento.
 
 Estrutura: `core.js` (regras originais), `app.js` (interface original), `watson-core.js` (cálculos), `watson.js` (interface Watson), `battle-core.js` (regras RPG), `battle.js` (interface RPG), `style.css`, `manifest.webmanifest`, `sw.js`, `assets/`, `tests/`, `.github/workflows/test.yml`.
 
