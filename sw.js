@@ -1,0 +1,6 @@
+'use strict';
+const CACHE='221b-watson-1.1.0',BASE=new URL('./',self.location.href);const paths=['./','index.html','style.css','core.js','app.js','watson-core.js','watson.js','manifest.webmanifest','assets/icone.svg','assets/porta.webp','assets/tabuleiro.webp','assets/missoes.webp','assets/icon-192.png','assets/icon-512.png'];const urls=paths.map(p=>new URL(p,BASE).href);
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(urls.map(u=>new Request(u,{cache:'reload'}))))));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('221b-watson-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));
+self.addEventListener('message',e=>{if(e.data==='ACTIVATE')self.skipWaiting();});
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==BASE.origin||!u.pathname.startsWith(BASE.pathname))return;if(e.request.mode==='navigate'&&(u.pathname===BASE.pathname||u.pathname===new URL('index.html',BASE).pathname)){e.respondWith(caches.open(CACHE).then(c=>c.match(new URL('index.html',BASE).href)).then(r=>r||fetch(e.request)));return;}if(urls.includes(u.href))e.respondWith(caches.open(CACHE).then(c=>c.match(u.href)).then(r=>r||fetch(e.request)));});

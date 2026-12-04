@@ -1,73 +1,48 @@
-# 221B — O Caso dos 10 Mil 🕵️
+# 221B — O Caso dos 10 Mil | Operação Watson
 
-Jogo pessoal de economia para a temporada 2027. Objetivo: acumular R$ 10.000 reais, sem compras dentro do jogo e sem integrações bancárias.
+**Versão 1.1.0** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
 
-**Versão:** 1.0.0 | HTML5, CSS3 e JavaScript puro | Sem bibliotecas, servidores, contas ou APIs pagas.
+## Executar e preservar seus dados
 
-## Executar
+1. Extraia toda a pasta. Abra `index.html` no Chrome ou Edge para testar localmente. Não abra o HTML dentro do ZIP.
+2. Para testar PWA e offline, execute `python -m http.server 8000` dentro da pasta e acesse `http://localhost:8000` (Python gratuito), ou publique no GitHub Pages HTTPS.
+3. Antes de atualizar, exporte um backup JSON na V1.0. A V1.1 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
+4. O JSON exportado pela V1.1 também pode ser lido pela V1.0. Preferências de som e meta mensal ficam em uma chave local separada e não fazem parte do backup financeiro.
 
-1. Extraia toda a pasta do ZIP (não abra apenas o HTML dentro do ZIP).
-2. Abra `index.html` no Chrome ou Edge. Mantenha os outros arquivos na mesma pasta.
-3. Para desenvolvimento, opcionalmente instale o Python gratuito e execute `python -m http.server 8000` dentro da pasta; abra `http://localhost:8000`. Mantenha o mesmo endereço/porta entre sessões para acessar o mesmo armazenamento.
+## Novidades da Operação Watson
 
-## Regras
+- Calendário mensal navegável, segunda a domingo, com detalhes e total de depósitos do dia e mês.
+- Contagem regressiva para 2027, ou dias de campanha restantes até 31/12/2027.
+- Metas diária, semanal e mensal (mensal ajustável, padrão R$ 833,34). Metas diária e semanal são arredondadas para cima a partir da meta anualizada.
+- Relatório com média por depósito, dias ativos, melhor mês, sequência recente, últimos 12 meses e distribuição por tipo de registro. A projeção é linear, com o ritmo dos últimos 30 dias corridos ou desde o primeiro depósito se mais recente. Não inclui rendimentos nem é garantia. Valores que projetem mais de 100 anos não exibem data.
+- Roleta animada com modalidade de pista, avulso e presente, respeitando o limite informado. Som opcional (desligado por padrão). A roda é ilustrativa, não representa valores fixos.
+- Três envelopes com missões surpresa; escolha um, ou gere um novo conjunto. Não exigem dinheiro nem registram depósitos.
+- Modo turbo: até três pistas abertas distintas, com soma dentro do limite da roleta. Cada registro precisa ser confirmado individualmente.
+- Cinco conquistas secretas adicionais; recalculadas com o histórico, sem pagamento ou bônus financeiro fictício.
+- PWA: manifesto, ícones, service worker e cache dos recursos locais. Requer primeira visita online, HTTPS ou localhost. Sem sincronização entre aparelhos.
 
-- Cada pista de 1 a 140 corresponde ao valor em reais, uma única vez. Soma: R$ 9.870.
-- A missão final é um depósito separado de R$ 130. Pode ser concluída a qualquer momento.
-- Dinheiro avulso e presentes recebidos contam para a meta, mesmo sem pista. Um presente pode resolver uma pista de valor idêntico ainda aberta; é um único registro, não dois depósitos.
-- Sorteios sugerem valores dentro de um limite definido pelo jogador. Não movimentam nem registram dinheiro. O presente sorteado é apenas uma sugestão opcional, não uma promessa de recebimento.
-- 1 XP por real inteiro acumulado. Níveis e troféus são recalculados quando um registro é excluído.
-- A meta pode ser alcançada sem concluir todo o tabuleiro se houver depósitos extras.
+## Regras financeiras (preservadas da V1.0)
 
-## Dados e segurança
+Cada pista de 1 a 140 é um valor em reais único. Soma: R$ 9.870, mais missão final independente de R$ 130. Avulsos e presentes contam para a mesma meta. Um presente pode resolver uma pista de valor idêntico ainda aberta, mas conta apenas uma vez no saldo. O jogo não movimenta contas. Registre somente valores realmente guardados e não comprometa despesas essenciais. Sorteios são opcionais e não são promessas de presentes. 1 XP por real inteiro acumulado.
 
-O jogo não pede credenciais bancárias e funciona sem internet após extrair a pasta. Os registros ficam em `localStorage` no navegador. O comportamento de armazenamento de páginas `file://` depende do navegador; se necessário use o servidor local ou GitHub Pages. Não há sincronização entre dispositivos, autenticação, criptografia dedicada ou conexão bancária. Exportar JSON preserva os dados, CSV serve para planilhas. Importar JSON **substitui** o progresso após confirmação. Não publique seus backups ou anotações financeiras no GitHub. Não use o app como único registro financeiro.
+## Privacidade
 
-## Estrutura
-
-```text
-221B-V1.0/
-├── index.html
-├── style.css
-├── core.js
-├── app.js
-├── assets/
-│   ├── icone.svg
-│   ├── porta.webp
-│   ├── tabuleiro.webp
-│   └── missoes.webp
-├── tests/core.test.js
-├── .github/workflows/test.yml
-├── .gitignore
-├── .nojekyll
-├── CHANGELOG.md
-└── README.md
-```
+Dados e preferências ficam em localStorage. Não há autenticação, sincronização, criptografia dedicada ou rastreamento. Importar JSON substitui os registros após confirmação. O CSV é destinado a planilhas. Não publique seus backups no GitHub. Faça backup antes de atualizar, trocar de aparelho ou limpar dados do navegador. A instalação em tela inicial pode ter armazenamento próprio, especialmente no iOS; use backup/importação se necessário.
 
 ## Testes
 
-Com Node.js 22 (gratuito), execute `node --test tests/core.test.js`. Os testes verificam regras financeiras, validação, sorteio e duplicidades. A ação GitHub verifica automaticamente os testes ao enviar commits.
+Node.js 22, gratuito, sem npm install:
 
-## GitHub
-
-Crie um repositório vazio com o nome sugerido `PROJETO-221B`, sem README inicial. Em PowerShell, dentro da pasta extraída, com Git instalado:
-
-```powershell
-git init
-git add .
-git commit -m "feat: primeira versão do Projeto 221B"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/PROJETO-221B.git
-git push -u origin main
+```sh
+node --test tests/*.test.js
 ```
 
-Substitua `SEU-USUARIO` pelo usuário do GitHub. Para publicar o jogo estático, use Settings → Pages → Deploy from a branch → main → / (root), em um repositório público elegível. O código ficará público; os dados locais não são enviados ao repositório. Não inclua backups no Git. Depois de publicar, importe o backup no novo endereço para migrar seu progresso. Nenhum serviço pago é necessário para execução local.
+O workflow GitHub Actions executa a mesma suíte. Consulte VALIDACAO.md para testes manuais. Os testes PWA simulam o service worker e não substituem instalação/uso offline em navegador real.
 
-## Roadmap
+## GitHub (repositório existente)
 
-- V1.1: calendário de depósitos, metas mensais, desafios semanais persistentes.
-- V2.0: campanha narrativa, Moriarty, conquistas adicionais e efeitos opcionais.
-- V3.0: PWA instalável e experiência offline com service worker.
-- Futuro: orçamento pessoal e múltiplas metas; sincronização somente se decidida e com privacidade adequada.
+Use a branch `dev/v1.1-watson`, copie a pasta extraída para a raiz do clone, preservando LICENSE e .git, execute os testes, commit e push. Abra PR para main somente após validar. A tag v1.0.0 continua intacta. Após merge, GitHub Pages publica main automaticamente. Crie a tag v1.1.0 apenas após aprovação. Não altere a origem do site nem a chave de armazenamento.
 
-Imagens: cartazes originais gerados para este projeto, convertidos para WebP. Não usa fontes externas, rastreadores ou recursos de terceiros em tempo de execução. O tema é inspirado no universo de Sherlock Holmes, sem afiliação oficial.
+Estrutura: `core.js` (regras originais), `app.js` (interface original), `watson-core.js` (cálculos), `watson.js` (interface nova), `style.css`, `manifest.webmanifest`, `sw.js`, `assets/`, `tests/`, `.github/workflows/test.yml`.
+
+Imagens: cartazes originais do projeto. Tema inspirado em Sherlock Holmes, sem afiliação oficial. Nenhuma dependência externa em tempo de execução.

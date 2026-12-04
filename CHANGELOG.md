@@ -1,3 +1,11 @@
+## 1.1.0 — Operação Watson
+
+- Calendário e relatório financeiro, contagem regressiva, metas ajustáveis e projeções.
+- Roleta animada, som opcional, presentes, envelopes e modo turbo.
+- Cinco conquistas secretas e PWA com cache offline.
+- Mantidos esquema e chave de armazenamento da V1.0.
+- Testes Node ampliados; validação visual e PWA real pendentes.
+
 # Histórico de versões
 
 ## 1.0.0 — 2026-12-04
