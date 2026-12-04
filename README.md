@@ -1,13 +1,21 @@
 # 221B — O Caso dos 10 Mil | Sherlock vs. Moriarty
 
-**Versão 2.5.0 — As Ruas de Londres** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
+**Versão 2.6.0 — The Strand Magazine** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
 
 ## Executar e preservar seus dados
 
 1. Extraia toda a pasta. Abra `index.html` no Chrome ou Edge para testar localmente. Não abra o HTML dentro do ZIP.
-2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8088 -c-1` dentro da pasta e acesse `http://localhost:8088` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
-3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.5 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
-4. O JSON exportado pela V2.5 também pode ser lido pela V1.0. Preferências de som, meta mensal, leitura, investigações e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8090 -c-1` dentro da pasta e acesse `http://localhost:8090` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
+3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.6 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
+4. O JSON exportado pela V2.6 também pode ser lido pela V1.0. Preferências de som, meta mensal, leitura, investigações e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+
+## V2.6 — The Strand Magazine
+
+- Três adaptações condensadas em português: Boêmia (6 quadros), Ruivos (3) e Carbúnculo Azul (3).
+- Capas, seleção de edição, selos literários, desafios e progresso independente.
+- O marcador original `221b.library.v1` é preservado; as novas edições possuem chaves próprias.
+- Arte gerada para o projeto, diálogos adaptados. Sem impacto financeiro; nove contos ainda no catálogo.
+- Novos recursos no cache offline 2.6.0. A leitura completa dos textos originais é externa e requer internet.
 
 ## V2.5 — As Ruas de Londres
 

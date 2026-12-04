@@ -1,3 +1,9 @@
+## 2.6.0 — The Strand Magazine
+
+- Duas novas HQs condensadas com três quadros cada e capas para as três edições.
+- Estante interativa, progresso e selos literários por revista; mantém o marcador da primeira HQ.
+- Cache offline atualizado; leitura e dedução sem efeito financeiro.
+
 ## 2.5.0 — As Ruas de Londres
 
 - Mapa narrativo com cinco locais, dez evidências, personagens e passaporte de selos.
