@@ -1,3 +1,8 @@
+## 2.5.0 — As Ruas de Londres
+
+- Mapa narrativo com cinco locais, dez evidências, personagens e passaporte de selos.
+- Progressão independente dos depósitos, persistência local e cache offline.
+
 ## 2.4.0 — A Sociedade Secreta
 
 - Dois casos interativos, seis cenas, doze evidências, escolhas com feedback e dicas de Watson.
