@@ -1,3 +1,11 @@
+## 2.0.1 — Edição cinematográfica
+
+- Duas animações GIF aprovadas (Moriarty e Caso Encerrado), com seis quadros em loop.
+- Enquadramento sem corte e fases visuais preservadas.
+- Alternativas estáticas para a preferência de movimento reduzido.
+- Cache PWA atualizado sem alteração do saldo ou do formato de backup.
+- 28 testes automatizados aprovados; validação visual no navegador real pendente.
+
 ## 2.0.0 — Sherlock vs. Moriarty
 
 - Combate, 10.000 HP ligados ao saldo, fases e cena final ilustrada.
