@@ -1,3 +1,10 @@
+## 2.4.0 — A Sociedade Secreta
+
+- Dois casos interativos, seis cenas, doze evidências, escolhas com feedback e dicas de Watson.
+- Relíquias exclusivas equipáveis e inspecionáveis no escritório; sem custo ou efeito financeiro.
+- Progresso independente em armazenamento local; cache atualizado, compatibilidade com a V2.3 e backups financeiros antigos.
+- 58 testes aprovados (50 anteriores e 8 novos; testes de cache ajustados para a nova versão). Validação visual em navegador real e publicação pendentes.
+
 ## 2.3.0 — Biblioteca de Baker Street
 
 - Primeira HQ original em seis quadros: Um escândalo na Boêmia.

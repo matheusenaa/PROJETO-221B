@@ -1,13 +1,22 @@
 # 221B — O Caso dos 10 Mil | Sherlock vs. Moriarty
 
-**Versão 2.3.0 — Biblioteca de Baker Street** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
+**Versão 2.4.0 — A Sociedade Secreta** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
 
 ## Executar e preservar seus dados
 
 1. Extraia toda a pasta. Abra `index.html` no Chrome ou Edge para testar localmente. Não abra o HTML dentro do ZIP.
-2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8087 -c-1` dentro da pasta e acesse `http://localhost:8087` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
-3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.3 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
-4. O JSON exportado pela V2.3 também pode ser lido pela V1.0. Preferências de som, meta mensal, leitura e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8088 -c-1` dentro da pasta e acesse `http://localhost:8088` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
+3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.4 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
+4. O JSON exportado pela V2.4 também pode ser lido pela V1.0. Preferências de som, meta mensal, leitura, investigações e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+
+## V2.4 — A Sociedade Secreta
+
+- Dois casos jogáveis: O enigma de Irene Adler (reconstituição livre do conto de 1891) e A Sociedade Secreta (mistério original fictício). Cada caso tem três cenas, duas evidências por cena, hipóteses com explicações e dica opcional de Watson.
+- O segundo caso libera após a conclusão do primeiro; sem requisito financeiro. Respostas incorretas não penalizam e podem ser refeitas. A narrativa progride por dedução correta; não há finais alternativos nesta versão.
+- Broche de Irene Adler e medalhão da Sociedade Secreta: relíquias cosméticas gratuitas, equipáveis e inspecionáveis no escritório. Nenhuma alteração no saldo, HP ou moedas.
+- Progresso salvo em `221b.society.v1`, independente do backup financeiro `schema: 1`; os marcadores anteriores permanecem. As relíquias não acompanham o backup financeiro. Não há sincronização entre aparelhos.
+- As cenas usam as ilustrações existentes da HQ e do escritório; os dois objetos têm novos SVGs. Transições CSS respeitam movimento reduzido. Sem novas HQs completas ou dublagem nesta versão.
+- Cache atualizado; 58 testes Node.js, incluindo interface simulada. A navegação Chromium foi bloqueada pela política do ambiente; valide interface e offline no seu dispositivo. Para publicar, use uma branch `dev/v2.4-sociedade` e preserve as tags anteriores.
 
 ## V2.3 — Biblioteca de Baker Street
 
