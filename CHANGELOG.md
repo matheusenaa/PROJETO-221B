@@ -1,3 +1,18 @@
+## 2.9.0 — Os Arquivos Perdidos
+
+- Substitui o retrato do Guardião por uma arte cinematográfica própria e quadrada.
+- Três salas secretas, sete evidências, três tipos de enigma e relíquias colecionáveis na galeria.
+- Mantém o combate, o perfil e o chapéu corrigido da V2.8. Sem mudanças no esquema financeiro.
+- Novo cache offline e seis testes automatizados adicionais.
+
+## 2.8.0 — A Rede de Moriarty
+
+- Corrige a posição do chapéu em todas as aparências; novo asset com aba curta e margem superior proporcional.
+- Adiciona cinco adversários, missões opcionais, dossiês ilustrados, dano sequencial e títulos virtuais.
+- Nova condecoração na identidade e integração com o nome do investigador.
+- Preserva saldo, carteira virtual, combate de Moriarty, armazenamento e backups anteriores.
+- Atualiza cache PWA e acrescenta oito testes automatizados.
+
 ## 2.7.0 — O Investigador
 
 - Perfil e guarda-roupa com nove retratos e acessórios equipáveis.
@@ -77,3 +92,17 @@
 - Sorteio por limite de orçamento, modalidades de pista, avulso e presente; missão surpresa.
 - Patentes, XP e troféus, histórico, armazenamento local, backup JSON e CSV.
 - Layout responsivo, cartazes originais e testes automatizados.
+
+## 3.0.0 — Baker Street Mobile (07/12/2026)
+- Seis áreas de navegação, telas independentes e menu inferior responsivo.
+- Retrato pessoal local (original preservado) em Início, Perfil e Rede; alternância para os retratos clássicos.
+- Backup completo dos registros e progressos conhecidos, foto opcional, restauração por substituição.
+- Opção de reduzir animações decorativas, cache renovado e todos os recursos anteriores mantidos.
+- Foto privada excluída do Git por padrão e fora do cache público.
+
+## 4.0.0 — Império Financeiro (consolidação 3.1 + 3.2 + 3.3 + 4.0)
+- 3.1: identidade dourada/vitoriana, abertura breve com opção de pular, transições e painel inicial com saldo real.
+- 3.2: confronto lado a lado, retrato pessoal preservado, HP e efeitos anteriores; progresso do investigador (não HP fictício).
+- 3.3: 12 cartas colecionáveis derivadas dos marcos e investigações, raridades, inspeção e brilho visual em cartas conquistadas. Sem compra ou sorteio de cartas.
+- 4.0: livro independente com receitas, despesas, reservas/resgates vinculados a metas, ativos, dívidas, filtros mensais, CSV e backup completo.
+- Revisão: cache 4.0, aviso global de atualização, proteção contra sobrescrita de registros por outra aba, validação de data/centavos/resgates/IDs e preservação do livro ao restaurar backup V3.0. 113 testes Node (99 regressões e 14 novos, incluindo simulações de interface). Chromium local bloqueado; validação real pendente.

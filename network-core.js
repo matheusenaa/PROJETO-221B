@@ -1,0 +1,14 @@
+/* Campanha paralela: o dano é derivado do cofre; não cria nem consome dinheiro. */
+(function(root){'use strict';const node=typeof module!=='undefined'&&module.exports,G=node?require('./core'):root.Game221B;
+const agents=Object.freeze([
+{id:'corvo',name:'O Corvo',role:'Mensageiro da organização',start:0,end:100000,art:'assets/network/corvo.webp',reward:'Selo do Corvo',brief:'Intercepte as mensagens que sustentam a rede.',mission:'Revise uma despesa não essencial e registre apenas a economia efetiva.'},
+{id:'arquivista',name:'O Arquivista',role:'Guardião dos livros secretos',start:100000,end:250000,art:'assets/network/arquivista.webp',reward:'Chave dos arquivos',brief:'Desvende os registros que ocultam os recursos da organização.',mission:'Confira assinaturas e cobranças recorrentes. Guarde o que realmente sobrar.'},
+{id:'corretor',name:'O Corretor',role:'Intermediário de Londres',start:250000,end:500000,art:'assets/network/corretor.webp',reward:'Moeda de Fleet Street',brief:'Desmonte a ligação entre os intermediários da cidade.',mission:'Separe uma renda extra ou presente, se receber e puder guardar.'},
+{id:'estrategista',name:'O Estrategista',role:'Conselheiro de Moriarty',start:500000,end:750000,art:'assets/network/estrategista.webp',reward:'Insígnia de Reichenbach',brief:'Enfraqueça o último núcleo de apoio do professor.',mission:'Planeje as próximas despesas e escolha uma economia compatível com seu orçamento.'},
+{id:'guardiao',name:'O Guardião',role:'Último aliado do professor',start:750000,end:G.GOAL,art:'assets/network/guardiao.webp',reward:'Ordem dos Investigadores 221B',brief:'Feche o cerco contra o último aliado. Moriarty cairá ao alcançar os dez mil.',mission:'Proteja o que já guardou; não antecipe depósitos se isso comprometer contas essenciais.'}
+].map(Object.freeze));
+const clamp=(n,min,max)=>Math.min(max,Math.max(min,n));
+function fromTotal(total){const capped=clamp(total,0,G.GOAL);const opponents=agents.map(a=>{const max=a.end-a.start,damage=clamp(capped-a.start,0,max);return {...a,max,damage,hp:max-damage,percent:100*(max-damage)/max,status:damage===max?'defeated':capped>=a.start?'active':'locked'};});const defeated=opponents.filter(a=>a.status==='defeated');return {total,opponents,defeated,active:opponents.find(a=>a.status==='active')||null,complete:capped===G.GOAL,progress:100*capped/G.GOAL};}
+function view(entries){return fromTotal(G.summarize(entries).total);}
+function impact(before,after){const b=fromTotal(before),a=fromTotal(after);return a.opponents.map((x,i)=>({id:x.id,name:x.name,damage:Math.max(0,x.damage-b.opponents[i].damage),defeated:x.status==='defeated'&&b.opponents[i].status!=='defeated'})).filter(x=>x.damage>0);}
+const api={agents,fromTotal,view,impact};if(node)module.exports=api;else root.Network221B=api;})(typeof globalThis!=='undefined'?globalThis:this);

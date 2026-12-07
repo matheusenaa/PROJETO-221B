@@ -1,13 +1,32 @@
 # 221B — O Caso dos 10 Mil | Sherlock vs. Moriarty
 
-**Versão 2.7.0 — O Investigador** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
+**Versão 2.9.0 — Os Arquivos Perdidos** · Temporada 2027 · Meta R$ 10.000 · HTML, CSS e JavaScript puro. Sem bibliotecas externas, anúncios, integrações bancárias ou serviços pagos necessários.
 
 ## Executar e preservar seus dados
 
 1. Extraia toda a pasta. Abra `index.html` no Chrome ou Edge para testar localmente. Não abra o HTML dentro do ZIP.
-2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8090 -c-1` dentro da pasta e acesse `http://localhost:8090` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
-3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.7 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
-4. O JSON exportado pela V2.7 também pode ser lido pela V1.0. Preferências de som, meta mensal, leitura, investigações e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+2. Para testar PWA e offline, execute `npx --yes http-server . -a 127.0.0.1 -p 8093 -c-1` dentro da pasta e acesse `http://127.0.0.1:8093` (Node.js/NPM gratuitos), ou publique no GitHub Pages HTTPS.
+3. Antes de atualizar, exporte um backup JSON na versão anterior. A V2.9 usa a mesma chave `221b.game.v1` e o mesmo esquema `schema: 1`. No mesmo navegador e endereço, o saldo permanece; se mudar de endereço, pasta ou aparelho, importe o backup.
+4. O JSON exportado pela V2.9 também pode ser lido pela V1.0. Preferências de som, meta mensal, leitura, investigações e decoração ficam em uma chave local separada e não fazem parte do backup financeiro.
+
+## V2.9 — Os Arquivos Perdidos
+
+- Retrato exclusivo realista do Guardião (WebP, quadrado, sem recorte de quadrinhos).
+- Três salas sequenciais com sete evidências: cifra de deslocamento, ordenação cronológica e combinação fictícia de cofre.
+- Dicas opcionais de Watson, tentativas ilimitadas e três relíquias na galeria própria; título Guardião dos Arquivos Perdidos ao concluir.
+- Progresso local `221b.archives.v1`, independente dos depósitos e das moedas virtuais. As relíquias não são equipáveis no escritório nesta versão.
+- Cache PWA 2.9.0. Mantém a chave financeira `221b.game.v1` e o esquema de backup anteriores.
+- Testes: `node --test` (92 testes). Veja `VALIDACAO_V29.md`.
+
+## V2.8 — A Rede de Moriarty
+
+- Cinco adversários secundários originais com dossiês ilustrados (recortes de artes da biblioteca), vida própria, efeitos CSS de impacto e carimbo de neutralização.
+- Marcos acumulados de R$ 1.000, R$ 2.500, R$ 5.000, R$ 7.500 e R$ 10.000. Cada real guardado corresponde a um HP, com transição automática entre adversários e precisão de centavos. O combate principal mantém os mesmos cálculos.
+- Cinco missões opcionais e cinco títulos virtuais, com condecoração adicional na identidade ao finalizar a rede. Sem moedas adicionais nem exigência de depósitos.
+- Nome do investigador no dossiê e recompensas recalculadas após excluir ou importar depósitos.
+- Chapéu redesenhado, sem a aba inferior que cobria o rosto, com encaixe proporcional por aparência e margem superior.
+- Cache offline 2.8.0, com limpeza do cache 2.7.0; formato do backup financeiro inalterado.
+- Para testar: `node --test` (86 testes), depois siga `VALIDACAO_V28.md`.
 
 ## V2.7 — O Investigador
 
@@ -119,3 +138,21 @@ O empório oferece quatro acessórios cosméticos por moedas virtuais conquistad
 O backup financeiro permanece no formato schema 1; os temas, itens guardados, trocas virtuais e baús abertos são preferências locais deste navegador, não incluídas no backup financeiro. Os recursos novos fazem parte do cache PWA 2.2.0. Nenhuma dependência paga ou API externa.
 
 Teste com `node --test` (44 testes) e `npx --yes http-server . -a 127.0.0.1 -p 8086 -c-1`. Abra http://localhost:8086. Se a porta estiver reservada, escolha outra porta livre. Consulte VALIDACAO_V22.md. A navegação real do Chromium neste ambiente foi bloqueada por política; interface visual, GIF, áudio e offline precisam da validação no aparelho do usuário.
+
+## V3.0 — Baker Street Mobile
+
+Execute `node --test` e `npx --yes http-server . -a 127.0.0.1 -p 8094 -c-1`. Abra http://127.0.0.1:8094. A navegação divide o conteúdo entre Início, Cofre, Batalha, Casos, Perfil e Ajustes. O retrato original do pacote pessoal está em `private/investigador.webp` (ignorado pelo Git); a primeira abertura em localhost importa a foto localmente, se disponível. No GitHub Pages, escolha Perfil > Escolher minha foto, ou restaure um backup completo que inclua a foto. A imagem não é enviada a servidores pelo jogo. O retrato pessoal não recebe sobreposições de chapéu; use Alternar retrato para equipar visualmente os itens clássicos. Os valores reais são calculados pelos módulos anteriores.
+
+Ajustes > Exportar jogo completo inclui os dados persistidos dos módulos. Marque a opção de foto apenas se quiser transportá-la. Restauração substitui os dados do jogo, não os soma; exporte antes. Backups financeiros anteriores continuam aceitos em Cofre > Histórico. Não há sincronização automática. Não publique o diretório `private/`, backups ou dados reais. Utilize `git status` e `git check-ignore private/investigador.webp` antes de enviar. A V3.0 deve ser validada no navegador e no iPhone antes da publicação.
+
+## V4.0 — Império Financeiro (versão candidata)
+Consolida as expansões V3.1, V3.2, V3.3 e V4.0 sem substituir o tabuleiro original. Em **Cofre → Império financeiro**, registre receitas e despesas, crie metas com prazo, registre reservas e resgates, e cadastre posições de ativos e dívidas. O resultado mensal é receita menos despesa; o fluxo após reservas extras subtrai reservas e soma resgates. Nenhum desses valores altera o Caso dos 10 Mil. O fluxo não desconta o cofre original, mostrado separadamente; não some novamente metas e cofre ao patrimônio se já estiverem incluídos nos ativos. O patrimônio líquido é apenas ativos menos dívidas cadastrados; não há consulta bancária, rendimentos ou sincronização em nuvem. Atualize posições removendo a anterior; não registre duas posições do mesmo bem. Metas extras não possuem chefões próprios. O progresso das metas é cumulativo; o prazo não impede novas reservas. As cartas em **Perfil → Coleção lendária** são derivadas do progresso e não consomem moedas.
+
+### Atualização segura
+1. Na V3.0, exporte o backup completo, incluindo a foto somente se desejar transferi-la. Guarde-o fora do repositório.
+2. Extraia o ZIP em uma pasta nova, rode `node --test` (113 testes esperados), depois `npx --yes http-server . -a 127.0.0.1 -p 8095 -c-1`. Abra `http://127.0.0.1:8095`.
+3. Use apenas dados fictícios nos testes. Importe uma cópia de backup e verifique saldo, casos, HQ, acessórios, foto, metas e livro. O backup financeiro antigo (schema 1) permanece no Histórico. O backup completo V3.0 não apaga o livro novo; um backup V4.0 inclui o livro mesmo quando vazio.
+4. Para publicar, use exclusivamente o ZIP **GITHUB**, sem `private/`; mantenha LICENSE e .git intactos. Não envie dados JSON ou CSV. Depois de GitHub Actions e Pages concluídos, abra o app do iPhone online e use o botão **Atualização disponível** se aparecer. Feche/reabra e confirme V4.0 antes de testar offline. Não desinstale o app sem backup.
+5. Se duas abas modificarem o mesmo livro, a segunda gravação obsoleta é recusada; recarregue e confira os dados. Esta proteção não é sincronização entre dispositivos.
+
+Limites: 3 HQs condensadas de 12, sem dublagem; retratos e arte existentes, sem ranking online. A abertura e os brilhos são efeitos CSS, não vídeos ou modelos 3D. Prévia ilustrativa não é captura real. Sem ferramentas pagas adicionais.
